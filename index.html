@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Player Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form id="playerForm">
+  <h2>Player Registration</h2>
+
+  <input type="text" id="name" placeholder="Player Name" required>
+  <input type="number" id="jersey" placeholder="Jersey Number" required>
+
+  <select id="type" required>
+    <option value="">Select Player Type</option>
+    <option value="Batsman">Batsman</option>
+    <option value="Bowler">Bowler</option>
+    <option value="All-Rounder">All-Rounder</option>
+    <option value="Wicket-Keeper">Wicket-Keeper</option>
+  </select>
+
+  <button type="submit">Submit</button>
+</form>
+
+ <script src="script.js"></script>
+</body>
+</html>
+
+<div id="output"></div>
